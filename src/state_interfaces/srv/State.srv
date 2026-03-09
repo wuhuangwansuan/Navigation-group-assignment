@@ -1,0 +1,12 @@
+float32 target_x
+float32 target_y
+int8 DONE = 1
+int8 NOT = 0
+int8 progress
+---
+int8 SUCCESS = 1
+int8 FAIL = 0
+int8 result 
+float64 distence
+string state 
+int8 times
